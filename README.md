@@ -1,6 +1,6 @@
-# Pokefetch
+# Fastfetch-Pokefetch
 
-`pokefetch` displays a random Pokémon ASCII sprite alongside system information using Fastfetch, automatically adapting Fastfetch text colors (title, keys, values, and separators) to match the primary palette of the displayed Pokémon.
+`fastfetch-pokefetch` displays a random Pokémon ASCII sprite alongside system information using Fastfetch, automatically adapting Fastfetch text colors (title, keys, values, and separators) to match the primary palette of the displayed Pokémon.
 
 ## Requirements
 
